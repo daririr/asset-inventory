@@ -1,0 +1,10 @@
+/* библиотека утилитарных классов (базовые стили, компонентные классы, сreate new scratch file from selection */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+    margin: 0;  /* Убираем стандартный отступ, который добавляет браузер */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  /* Современный шрифт */
+}
